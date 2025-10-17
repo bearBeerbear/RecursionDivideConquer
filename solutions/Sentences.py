@@ -21,7 +21,7 @@ def main():
     data = input().splitlines()
 
     idx = 0
-    T = int(data[idx]);
+    T = int(data[idx])
     idx += 1  # Number of test cases
 
     for _ in range(T):
